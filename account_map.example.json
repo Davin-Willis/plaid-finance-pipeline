@@ -1,0 +1,7 @@
+{
+  "_comment": "Map each Plaid account_id to a role. Roles: balance:<Accounts column>, source:<transaction Source label>, debt:<Debt Details row>, ignore",
+  "abc123_from_link_setup": "source:Checking Bank",
+  "def456_from_link_setup": "source:Card A",
+  "ghi789_from_link_setup": "balance:HYSA",
+  "jkl012_from_link_setup": "debt:Student Loan"
+}
